@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #282c34;
+    margin: 0;
+    color: white;
+}
+.container {
+    text-align: center;
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    margin: 20px auto;
+}
+.cell {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    background: #61dafb;
+    border: 2px solid #333;
+    cursor: pointer;
+}
+.cell:hover {
+    background: #21a1f1;
+}
+.message {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    background: #ff9800;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover {
+    background: #e68900;
+}
+.result-screen {
+    text-align: center;
+}
